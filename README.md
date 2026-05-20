@@ -4,7 +4,7 @@ Machine Learning projects completed during the CodeAlpha internship.
 
 ## Tasks
 
-| # | Task | Description |
+|   | Task | Description |
 |---|------|-------------|
 | 1 | Iris Flower Classification | Multi-class classification using 5 ML models |
 | 2 | Car Price Prediction | Regression model to predict used car selling price |
